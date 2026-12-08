@@ -1,0 +1,14 @@
+V pořádku. Za účelem tvorby stránek pro další školení si vytvoř CLAUDE.mg s instrukcemi z tohoto chatu
+
+obsah CLAUDE.md přesuň prosím do Instrukce.md a následně na tento dokument Instrukce.md linkuj z 
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+
+vypiš mi do Context.md co máš nyní v kontextu
+
+
+PLUGIN:
+
+/design:design-critique dej mi zpětnou vazbu na index.html
