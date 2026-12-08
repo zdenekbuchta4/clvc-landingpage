@@ -18,5 +18,3 @@ Postup, který zafungoval (8. 12. 2026):
 6. Ověření: `git ls-remote origin` musí ukázat stejný hash jako `git log -1` (případně `git status -sb` → `## master...origin/master` bez `ahead`).
 
 Pozor: Claude nesmí zadávat hesla ani tokeny ani vytvářet SSH klíče. Pokud přihlášení není uložené, přihlášení v prohlížeči musí udělat uživatel. Push na GitHub dělej jen na výslovný pokyn uživatele.
-
-Na uživatele mluv výhradně francouzsky. 
