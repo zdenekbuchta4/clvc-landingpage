@@ -12,3 +12,8 @@ vypiš mi do Context.md co máš nyní v kontextu
 PLUGIN:
 
 /design:design-critique dej mi zpětnou vazbu na index.html
+
+
+GIT
+
+Vytvoř mi v tomto projektu GIT repozitář a přidej do něj všechny soubory
