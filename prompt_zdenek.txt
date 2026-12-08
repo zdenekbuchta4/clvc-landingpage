@@ -17,3 +17,13 @@ PLUGIN:
 GIT
 
 Vytvoř mi v tomto projektu GIT repozitář a přidej do něj všechny soubory
+
+udělej commit
+
+změna ceny a termínu
+
+commit
+
+udělej push do tohoto vzdáleného repozitáře 
+https://github.com/zdenekbuchta4/clvc-landingpage.git
+
